@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 
-// Live clock in Marrakech time
+// Live clock in Casablanca time
 export function LocalTime() {
   const [time, setTime] = useState<string | null>(null);
 

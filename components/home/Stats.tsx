@@ -9,18 +9,19 @@ const STATS = [
   { value: TIMELINE.filter((t) => t.type === "experience").length, label: "Internships" },
   { value: PROJECTS.length, label: "Projects built" },
   { value: TECH_STACK.length, label: "Core technologies" },
-  { value: 8, label: "Months of GenAIOT training" },
+  { value: 8, label: "Months of GenAIoT training" },
 ];
 
 export function CountUp({ to }: { to: number }) {
   const ref = useRef<HTMLSpanElement>(null);
   const inView = useInView(ref, { once: true });
   const reduce = useReducedMotion();
-  const [value, setValue] = useState(reduce ? to : 0);
+  // Start at the real value so the server-rendered HTML (crawlers, link previews, no-JS) never shows 0
+  const [value, setValue] = useState(to);
 
   useEffect(() => {
     if (!inView || reduce) {
-      if (reduce) setValue(to);
+      setValue(to);
       return;
     }
     let frame = 0;

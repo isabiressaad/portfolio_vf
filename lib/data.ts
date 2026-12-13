@@ -28,15 +28,15 @@ export interface TimelineItem {
 
 export const PERSONAL_INFO = {
   name: "Sabir Essaad",
-  title: "Full Stack & AI Developer",
-  status: "Open to opportunities",
-  location: "Marrakech, Morocco",
-  tagline: "Computer Science & Networks engineering student. Full stack developer.",
-  heroHeadline: "Full stack developer building web, mobile and AI-powered applications.",
+  title: "AI & Automation Engineer",
+  status: "Available for freelance projects",
+  location: "Casablanca, Morocco",
+  tagline: "AI & Automation Engineer. AI agents, RAG chatbots and workflow automation.",
+  heroHeadline: "AI engineer building AI agents, chatbots and automations that save businesses time.",
   heroSubtext:
-    "Computer Science & Networks engineering student at EMSI. I've built real applications during internships at XAI, Norsys and RIDA ANIS, and I'm now applying generative and agentic AI in an enterprise project at Fusion AI.",
+    "Engineer in Computer Science & Networks (EMSI) with a Master's in Artificial Intelligence (Université Côte d'Azur). I design AI agents, RAG chatbots and workflow automations, and deploy them as secure, production-ready systems.",
   email: "sabiressaad24@gmail.com",
-  github: "https://github.com/sabiressaad",
+  github: "https://github.com/isabiressaad",
   linkedin: "https://linkedin.com/in/sabiressaad/",
   cvUrl: "/cv.pdf",
 };
@@ -63,6 +63,17 @@ export const PRINCIPLES = [
 ];
 
 export const PROJECTS: Project[] = [
+  {
+    id: "banking-test-automation",
+    title: "Banking Test Automation Platform",
+    subtitle: "PFE internship project — Development Engineer",
+    description:
+      "Platform that automates the testing of banking applications, with a modular back end, secure authentication and an integrated generative AI module.",
+    category: "Internship",
+    context: "Orchedia",
+    period: "02/2026 — 07/2026",
+    tags: ["React", "PostgreSQL", "Generative AI", "Test automation"],
+  },
   {
     id: "smart-real-estate",
     title: "Smart Real Estate Platform",
@@ -162,7 +173,7 @@ export const TECH_STACK: TechItem[] = [
   { name: "MongoDB", category: "Backend & Data", description: "Document storage for EmotionLearn." },
 
   // AI & DevOps
-  { name: "Generative & agentic AI", category: "AI & DevOps", description: "GenAIOT program and the Fusion AI enterprise project." },
+  { name: "Generative & agentic AI", category: "AI & DevOps", description: "AI agents and workflow automations at Digi Eye, GenAIoT agentic AI track." },
   { name: "NLP & Transformers", category: "AI & DevOps", description: "Code generation with the OpenAI API on MobiCode." },
   { name: "Docker", category: "AI & DevOps", description: "Containerized apps across internship projects." },
   { name: "Git & CI/CD", category: "AI & DevOps", description: "GitHub workflows and delivery pipelines." },
@@ -170,30 +181,45 @@ export const TECH_STACK: TechItem[] = [
 
 export const TIMELINE: TimelineItem[] = [
   {
-    id: "fusion-ai",
-    period: "4 months",
-    role: "AI Engineering Intern — Enterprise Project",
-    institution: "Fusion AI",
+    id: "digi-eye",
+    period: "09/2026 — Present",
+    role: "AI & Automation Engineer Intern — Enterprise Project",
+    institution: "Digi Eye (ABA Technology)",
     type: "experience",
+    location: "Casablanca, Hybrid",
     description:
-      "In-company project internship completed as the second half of the GenAIOT training program.",
+      "Enterprise project on the Fusion AI platforms at Digi Eye, a subsidiary of ABA Technology, as part of the GenAIoT national program (agentic AI track).",
     highlights: [
-      "4-month enterprise project carried out within the Fusion AI team.",
-      "Applied the generative and agentic AI curriculum to a real business use case.",
+      "Designed and built workflow automations that remove repetitive manual tasks.",
+      "Tested and validated the company's platforms for quality and reliability.",
+      "Currently developing an AI agent.",
+    ],
+  },
+  {
+    id: "orchedia",
+    period: "02/2026 — 07/2026",
+    role: "Development Engineer Intern (PFE)",
+    institution: "Orchedia (FinTech startup)",
+    type: "experience",
+    location: "Remote",
+    description:
+      "Platform that automates the testing of banking applications: modular back end, secure authentication and an integrated generative AI module.",
+    highlights: [
+      "6-month end-of-studies project (PFE).",
+      "React, PostgreSQL and a generative AI module.",
     ],
   },
   {
     id: "genaiot",
-    period: "8 months",
-    role: "Generative & Agentic AI Training Program",
-    institution: "GenAIOT",
+    period: "2026",
+    role: "GenAIoT National Program — Agentic AI Track",
+    institution: "GenAIoT",
     type: "education",
     description:
-      "8-month training program: 4 months of theory followed by a 4-month in-company project internship at Fusion AI.",
+      "Generative and agentic AI training program: theory, then an enterprise project at Digi Eye (ABA Technology) on the Fusion AI platforms.",
     highlights: [
-      "Theory — 2 months: common core.",
-      "Theory — 2 months: agentic AI specialization.",
-      "Practice — 4 months: enterprise project internship at Fusion AI.",
+      "Theory: common core, then agentic AI specialization.",
+      "Practice: 4-month enterprise project at Digi Eye (ABA Technology).",
     ],
   },
   {
@@ -236,14 +262,26 @@ export const TIMELINE: TimelineItem[] = [
     ],
   },
   {
+    id: "uca",
+    period: "Graduated 2026",
+    role: "Master's Degree in Artificial Intelligence",
+    institution: "Université Côte d'Azur",
+    type: "education",
+    location: "France",
+    description: "Double degree with the EMSI engineering program.",
+    highlights: [
+      "Artificial intelligence specialization, completed alongside the engineering degree.",
+    ],
+  },
+  {
     id: "emsi",
-    period: "2021 — Present",
+    period: "2021 — 2026",
     role: "Engineering Degree in Computer Science & Networks",
     institution: "EMSI (École Marocaine des Sciences de l'Ingénieur)",
     type: "education",
     location: "Morocco",
     description:
-      "Preparatory cycle (2021 — 2023) followed by the engineering cycle (2023 — present).",
+      "Preparatory cycle (2021 — 2023) followed by the engineering cycle (2023 — 2026), with a double degree in AI at Université Côte d'Azur.",
     highlights: [
       "Advanced programming, web development, and databases.",
       "Network administration, DevOps, and cloud computing.",
@@ -252,9 +290,33 @@ export const TIMELINE: TimelineItem[] = [
   },
 ];
 
+export const SERVICES = [
+  {
+    title: "AI chatbots on your documents",
+    description:
+      "RAG assistants that answer from your PDFs, website or knowledge base, cite their sources and run on your site or WhatsApp.",
+  },
+  {
+    title: "AI agents & workflow automation",
+    description:
+      "Agents and n8n / Python workflows that handle emails, leads, reports and CRM updates so your team doesn't have to.",
+  },
+  {
+    title: "Private, self-hosted AI",
+    description:
+      "Open-source LLMs deployed on your own server with Docker, access control and monitoring, so your data stays with you.",
+  },
+  {
+    title: "Full stack AI products",
+    description:
+      "From idea to production: web app, API, database and the AI features inside it, in React, Python and Spring Boot.",
+  },
+];
+
 export const CERTIFICATIONS = [
+  "GenAIoT National Program — Agentic AI Track",
   "Meta Developer Certificates (Front-End & Back-End)",
-  "Introduction to Docker",
+  "IBM — Containers with Docker, Kubernetes & OpenShift",
   "PSM I",
   "Google Data Analytics",
 ];

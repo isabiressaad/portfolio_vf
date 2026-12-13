@@ -20,18 +20,21 @@ const body = Manrope({
 });
 
 export const metadata: Metadata = {
-  title: "Sabir Essaad — Full Stack & AI Developer",
+  title: "Sabir Essaad — AI & Automation Engineer",
   description:
-    "Computer Science & Networks engineering student at EMSI and full stack developer. Web, mobile, and AI-powered applications.",
+    "AI & Automation Engineer. AI agents, RAG chatbots, workflow automation and private AI deployments. Engineer (EMSI) with a Master's in AI (Université Côte d'Azur).",
   keywords: [
     "Sabir Essaad",
+    "AI Engineer",
+    "AI Agents",
+    "RAG Chatbot",
+    "Workflow Automation",
     "Full Stack Developer",
-    "AI Developer",
     "Generative AI",
     "EMSI",
     "React",
     "Spring Boot",
-    "Marrakech",
+    "Casablanca",
   ],
   authors: [{ name: "Sabir Essaad" }],
   openGraph: {

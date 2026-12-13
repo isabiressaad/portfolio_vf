@@ -237,6 +237,7 @@ const MOCKUPS: Record<string, () => JSX.Element> = {
   mobicode: MobiCode,
   medicare: MediCare,
   "banking-system": Banking,
+  "banking-test-automation": Banking,
   "clinic-management": Clinic,
 };
 

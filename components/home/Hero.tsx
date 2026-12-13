@@ -5,7 +5,7 @@ import { useEffect, useState } from "react";
 import { motion, useReducedMotion } from "framer-motion";
 import { PERSONAL_INFO } from "@/lib/data";
 
-const ROLES = ["a Full Stack Developer.", "an AI Engineering Intern.", "an Engineering Student."];
+const ROLES = ["an AI & Automation Engineer.", "an AI agent builder.", "a Full Stack Developer."];
 const ease = [0.22, 1, 0.36, 1] as const;
 
 // Types each role, pauses, erases it, then moves to the next one
@@ -69,7 +69,7 @@ export function Hero({ avatarSrc }: { avatarSrc?: string | null }) {
               Hello! I&apos;m <span className="font-semibold text-accent">{PERSONAL_INFO.name}</span>
             </p>
             <h1 className="mt-2 max-w-md text-4xl font-semibold leading-tight tracking-tight sm:text-5xl">
-              Building web, mobile and <span className="text-gradient">AI products.</span>
+              Building AI agents and <span className="text-gradient">automations.</span>
             </h1>
           </div>
         </motion.div>
@@ -83,7 +83,7 @@ export function Hero({ avatarSrc }: { avatarSrc?: string | null }) {
         </motion.p>
 
         <motion.p {...enter(2)} className="mt-3 text-base text-muted sm:text-lg">
-          Currently an AI Engineering Intern at <span className="font-semibold text-accent">Fusion AI</span>
+          Currently building AI automations at <span className="font-semibold text-accent">Digi Eye (ABA Technology)</span>
         </motion.p>
 
         <motion.p {...enter(3)} className="mt-6 max-w-2xl text-base leading-relaxed text-muted sm:text-lg">

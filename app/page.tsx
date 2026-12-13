@@ -3,6 +3,7 @@ import { AboutBento } from "@/components/home/AboutBento";
 import { ProjectBento } from "@/components/home/ProjectBento";
 import { StackOrbit } from "@/components/home/StackOrbit";
 import { ContactSection } from "@/components/home/ContactSection";
+import { ServicesSection } from "@/components/home/ServicesSection";
 import { Section } from "@/components/ui/Section";
 import { findPublicImage } from "@/lib/assets";
 
@@ -16,9 +17,16 @@ export default function Home() {
         <AboutBento avatarSrc={avatar} />
       </Section>
       <Section
+        id="services"
+        title="What I can build for you"
+        intro="AI that takes real work off your plate, built and deployed end to end."
+      >
+        <ServicesSection />
+      </Section>
+      <Section
         id="work"
         title="Projects"
-        intro="Internship and academic projects across web, mobile and AI."
+        intro="Internship and academic projects across AI, web and mobile."
         action={{ href: "/work", label: "Project details" }}
       >
         <ProjectBento />

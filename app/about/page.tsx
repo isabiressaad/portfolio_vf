@@ -12,27 +12,29 @@ export default function AboutPage() {
   return (
     <>
       <PageHeader
-        title="I study computer science to build the thing, not describe it."
-        intro="Computer Science & Networks engineering student and full stack developer, working across web, mobile and AI."
+        title="I build AI that does the work, not just the demo."
+        intro="AI & Automation Engineer with a full stack background, building AI agents, chatbots and automations."
       />
 
       <div className="container-page grid gap-12 pb-20 lg:grid-cols-12 lg:gap-16">
         <Reveal className="space-y-5 text-lg leading-relaxed text-muted lg:col-span-7">
           <p>
-            I am a Computer Science &amp; Networks engineering student at EMSI, based in Marrakech. After the
-            preparatory cycle (2021 — 2023), I joined the engineering cycle, covering advanced programming, web
+            I am a Computer Science &amp; Networks engineer from EMSI, with a double degree: a Master&apos;s in
+            Artificial Intelligence from Université Côte d&apos;Azur (2026). My training covers programming, web
             development, databases, network administration, DevOps, cloud computing and artificial intelligence.
           </p>
           <p>
             Through internships at <strong className="font-semibold text-ink">RIDA ANIS</strong>,{" "}
             <strong className="font-semibold text-ink">Norsys</strong> and{" "}
             <strong className="font-semibold text-ink">XAI</strong>, I built a stock management system, an AI-assisted
-            HR solution and a real estate platform with interactive 3D models. I then joined the{" "}
-            <strong className="font-semibold text-ink">GenAIOT</strong> program: 4 months of theory on generative and
-            agentic AI, followed by a 4-month enterprise project at{" "}
-            <strong className="font-semibold text-ink">Fusion AI</strong>.
+            HR solution and a real estate platform with interactive 3D models. For my end-of-studies project at{" "}
+            <strong className="font-semibold text-ink">Orchedia</strong>, I built a platform that automates banking
+            application testing, with a generative AI module. Through the{" "}
+            <strong className="font-semibold text-ink">GenAIoT</strong> program (agentic AI track), I now work at{" "}
+            <strong className="font-semibold text-ink">Digi Eye (ABA Technology)</strong> on the Fusion AI platforms,
+            building workflow automations and an AI agent.
           </p>
-          <p>I am open to opportunities in full stack development, mobile, AI/ML and data engineering.</p>
+          <p>I take on freelance projects in AI agents, RAG chatbots, workflow automation and full stack AI products.</p>
           <div className="flex flex-col gap-3 pt-4 sm:flex-row">
             <a href={PERSONAL_INFO.cvUrl} target="_blank" rel="noopener noreferrer" className="btn-primary">
               Download CV

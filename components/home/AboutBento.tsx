@@ -45,8 +45,8 @@ export function AboutBento({ avatarSrc }: { avatarSrc?: string | null }) {
           <h3 className="mt-6 text-2xl font-semibold sm:text-3xl">{PERSONAL_INFO.name}</h3>
           <p className="mt-1 font-medium text-accent">{PERSONAL_INFO.title}</p>
           <p className="mt-4 leading-relaxed text-muted">
-            Computer Science &amp; Networks engineering student at EMSI. I like turning ideas into complete products,
-            from the database and API to the interface, and increasingly with AI at the core.
+            Engineer in Computer Science &amp; Networks (EMSI) with a Master&apos;s in AI (Université Côte d&apos;Azur).
+            I build AI agents, chatbots and automations, from the model and the workflow to the API and the interface.
           </p>
           <div className="mt-auto flex flex-wrap gap-3 pt-6">
             <a href={PERSONAL_INFO.cvUrl} target="_blank" rel="noopener noreferrer" className="btn-primary">
