@@ -9,7 +9,7 @@ export default function WorkPage() {
     <>
       <PageHeader
         title="Projects"
-        intro="Web, mobile and AI applications built during internships and at EMSI. Filter by type and open a project for details."
+        intro="Open-source AI demos, plus web, mobile and AI applications built during internships and at EMSI. Filter by type and open a project for details."
       />
       <div className="container-page pb-24">
         <ProjectsGrid showFilter />

@@ -3,10 +3,11 @@ export interface Project {
   title: string;
   subtitle: string;
   description: string;
-  category: "Internship" | "Academic";
+  category: "Open source" | "Internship" | "Academic";
   context: string;
   period?: string;
   tags: string[];
+  repo?: string;
 }
 
 export interface TechItem {
@@ -63,6 +64,30 @@ export const PRINCIPLES = [
 ];
 
 export const PROJECTS: Project[] = [
+  {
+    id: "rag-document-chatbot",
+    title: "RAG Document Chatbot",
+    subtitle: "AI assistant that answers from your own documents",
+    description:
+      "Upload PDFs, text or Markdown files and ask questions in plain language. Every answer cites the exact file and page it comes from, and the bot says so when the answer isn't in the documents instead of inventing one. Runs 100% locally with Ollama, or with any OpenAI-compatible API.",
+    category: "Open source",
+    context: "Freelance demo",
+    period: "2026",
+    tags: ["Python", "RAG", "ChromaDB", "Ollama", "OpenAI API", "Streamlit"],
+    repo: "https://github.com/isabiressaad/rag-document-chatbot",
+  },
+  {
+    id: "whatsapp-ai-booking-agent",
+    title: "WhatsApp AI Booking Agent",
+    subtitle: "AI agent that books appointments on WhatsApp",
+    description:
+      "Tool-calling agent for a hair salon: it checks real availability, books, lists and cancels appointments over WhatsApp, and the owner sees every booking in a dashboard. Built-in guardrails stop the model from inventing names or slots.",
+    category: "Open source",
+    context: "Freelance demo",
+    period: "2026",
+    tags: ["Python", "AI agents", "Tool calling", "FastAPI", "Twilio WhatsApp", "SQLite"],
+    repo: "https://github.com/isabiressaad/whatsapp-ai-booking-agent",
+  },
   {
     id: "banking-test-automation",
     title: "Banking Test Automation Platform",

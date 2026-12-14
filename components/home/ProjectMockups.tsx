@@ -229,7 +229,37 @@ function Clinic() {
   );
 }
 
+function WhatsAppAgent() {
+  const msgs: { me: boolean; text: string }[] = [
+    { me: true, text: "Hi! Can I book a haircut tomorrow afternoon?" },
+    { me: false, text: "Sure! Free slots tomorrow afternoon: 14:00, 15:00, 16:00. Which one works, and what's your name?" },
+    { me: true, text: "3pm please, I'm Sarah" },
+    { me: false, text: "Booked: haircut tomorrow at 15:00 for Sarah, 35 USD. See you then!" },
+  ];
+  return (
+    <Phone>
+      <div className="-mx-2.5 -mt-1 mb-2 flex items-center gap-1.5 bg-[#075E54] px-2.5 py-1.5">
+        <span className="h-4 w-4 rounded-full bg-[#25D366]/70" />
+        <span className="font-semibold text-white">Bella Hair Studio</span>
+      </div>
+      <ul className="space-y-1.5">
+        {msgs.map((m) => (
+          <li
+            key={m.text}
+            className={`max-w-[85%] rounded-lg px-2 py-1 leading-snug ${
+              m.me ? "ml-auto bg-[#25D366]/25 text-white" : "bg-white/10"
+            }`}
+          >
+            {m.text}
+          </li>
+        ))}
+      </ul>
+    </Phone>
+  );
+}
+
 const MOCKUPS: Record<string, () => JSX.Element> = {
+  "whatsapp-ai-booking-agent": WhatsAppAgent,
   "smart-real-estate": RealEstate,
   "smart-hr": SmartHr,
   "stock-management": StockManagement,

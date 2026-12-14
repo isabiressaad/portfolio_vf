@@ -26,7 +26,7 @@ export default function Home() {
       <Section
         id="work"
         title="Projects"
-        intro="Internship and academic projects across AI, web and mobile."
+        intro="Open-source AI demos, plus internship and academic projects across AI, web and mobile."
         action={{ href: "/work", label: "Project details" }}
       >
         <ProjectBento />

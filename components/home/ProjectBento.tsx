@@ -5,15 +5,15 @@ import { ProjectMockup } from "./ProjectMockups";
 
 // Card sizes in the bento grid, keyed by project id
 const LAYOUT: Record<string, string> = {
-  "smart-real-estate": "md:col-span-2 lg:col-span-4 lg:row-span-2",
-  "smart-hr": "lg:col-span-2 lg:row-span-2",
+  "rag-document-chatbot": "md:col-span-2 lg:col-span-4 lg:row-span-2",
+  "whatsapp-ai-booking-agent": "lg:col-span-2 lg:row-span-2",
 };
 
 export function ProjectBento() {
   return (
     <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-6 lg:auto-rows-[300px]">
       {PROJECTS.map((project, i) => {
-        const big = project.id === "smart-real-estate";
+        const big = project.id === "rag-document-chatbot";
         const image = findPublicImage(`projects/${project.id}`);
         return (
           <Reveal key={project.id} delay={(i % 3) * 0.06} className={`${LAYOUT[project.id] ?? "lg:col-span-2"}`}>
@@ -45,7 +45,11 @@ export function ProjectBento() {
                   </div>
                   <span
                     className={`shrink-0 rounded-full px-2.5 py-1 text-[11px] font-semibold ${
-                      project.category === "Internship" ? "bg-[#2092E5]/20 text-white" : "bg-accent-soft text-accent"
+                      project.category === "Open source"
+                        ? "bg-[#4ADE80]/15 text-[#4ADE80]"
+                        : project.category === "Internship"
+                          ? "bg-[#2092E5]/20 text-white"
+                          : "bg-accent-soft text-accent"
                     }`}
                   >
                     {project.category}
@@ -59,6 +63,16 @@ export function ProjectBento() {
                     </li>
                   ))}
                 </ul>
+                {project.repo && (
+                  <a
+                    href={project.repo}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-accent hover:underline"
+                  >
+                    View code on GitHub <span aria-hidden>→</span>
+                  </a>
+                )}
               </div>
             </article>
           </Reveal>

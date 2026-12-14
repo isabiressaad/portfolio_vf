@@ -7,6 +7,7 @@ import { PROJECTS, type Project } from "@/lib/data";
 
 const FILTERS = [
   { value: "All", label: "All projects" },
+  { value: "Open source", label: "Open source" },
   { value: "Internship", label: "Internships" },
   { value: "Academic", label: "Academic" },
 ] as const;
@@ -136,6 +137,16 @@ function ProjectRow({ project, open, onToggle }: { project: Project; open: boole
                   </li>
                 ))}
               </ul>
+              {project.repo && (
+                <a
+                  href={project.repo}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-accent hover:underline"
+                >
+                  View code on GitHub <span aria-hidden>→</span>
+                </a>
+              )}
             </div>
           </motion.div>
         )}
