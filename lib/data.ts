@@ -74,7 +74,6 @@ export const PROJECTS: Project[] = [
     context: "Freelance demo",
     period: "2026",
     tags: ["Python", "RAG", "ChromaDB", "Ollama", "OpenAI API", "Streamlit"],
-    repo: "https://github.com/isabiressaad/rag-document-chatbot",
   },
   {
     id: "whatsapp-ai-booking-agent",
@@ -86,7 +85,6 @@ export const PROJECTS: Project[] = [
     context: "Freelance demo",
     period: "2026",
     tags: ["Python", "AI agents", "Tool calling", "FastAPI", "Twilio WhatsApp", "SQLite"],
-    repo: "https://github.com/isabiressaad/whatsapp-ai-booking-agent",
   },
   {
     id: "banking-test-automation",
