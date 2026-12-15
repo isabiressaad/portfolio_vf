@@ -85,7 +85,18 @@ export const PROJECTS: Project[] = [
     context: "Freelance demo",
     period: "2026",
     tags: ["Python", "AI agents", "Tool calling", "FastAPI", "Twilio WhatsApp", "SQLite"],
+  },  {
+    id: "n8n-ai-lead-qualifier",
+    title: "AI Lead Qualifier (n8n)",
+    subtitle: "n8n automation that scores leads and drafts replies",
+    description:
+      "n8n workflow that reads inbound leads, lets an AI score and prioritize each one (hot, warm, cold or spam), drafts a personalized reply in the lead's own language and delivers a ranked Excel report. Runs locally and for free with Ollama, or with any OpenAI-compatible API.",
+    category: "Open source",
+    context: "Freelance demo",
+    period: "2026",
+    tags: ["n8n", "Automation", "Ollama", "LLM", "JavaScript", "Docker"],
   },
+
   {
     id: "banking-test-automation",
     title: "Banking Test Automation Platform",

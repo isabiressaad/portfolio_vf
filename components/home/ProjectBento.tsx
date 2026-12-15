@@ -7,6 +7,7 @@ import { ProjectMockup } from "./ProjectMockups";
 const LAYOUT: Record<string, string> = {
   "rag-document-chatbot": "md:col-span-2 lg:col-span-4 lg:row-span-2",
   "whatsapp-ai-booking-agent": "lg:col-span-2 lg:row-span-2",
+  "n8n-ai-lead-qualifier": "md:col-span-2 lg:col-span-6",
 };
 
 export function ProjectBento() {
@@ -14,16 +15,17 @@ export function ProjectBento() {
     <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-6 lg:auto-rows-[300px]">
       {PROJECTS.map((project, i) => {
         const big = project.id === "rag-document-chatbot";
+        const wide = project.id === "n8n-ai-lead-qualifier";
         const image = findPublicImage(`projects/${project.id}`);
         return (
           <Reveal key={project.id} delay={(i % 3) * 0.06} className={`${LAYOUT[project.id] ?? "lg:col-span-2"}`}>
-            <article className="card-glow group flex h-full flex-col transition-all duration-300 hover:-translate-y-1 hover:border-accent/70 hover:shadow-[0_20px_60px_-20px_rgb(32_146_229/0.6)]">
-              <div className={`relative overflow-hidden p-4 ${big ? "h-72 sm:h-80 lg:h-auto" : "h-56"} lg:min-h-0 lg:flex-1`}>
+            <article className={`card-glow group flex h-full flex-col ${wide ? "lg:flex-row" : ""} transition-all duration-300 hover:-translate-y-1 hover:border-accent/70 hover:shadow-[0_20px_60px_-20px_rgb(32_146_229/0.6)]`}>
+              <div className={`relative overflow-hidden p-4 ${big ? "h-72 sm:h-80 lg:h-auto lg:min-h-0 lg:flex-1" : wide ? "h-52 shrink-0 sm:h-72 lg:h-auto lg:w-3/5" : "h-56 lg:min-h-0 lg:flex-1"}`}>
                 <div aria-hidden className="halo absolute inset-0 opacity-60" />
                 <div className="relative h-full transition-transform duration-500 group-hover:scale-[1.03]">
                   {image ? (
                     // eslint-disable-next-line @next/next/no-img-element
-                    <img src={image} alt={`Screenshot of ${project.title}`} loading="lazy" className="h-full w-full rounded-xl object-cover object-top" />
+                    <img src={image} alt={`Screenshot of ${project.title}`} loading="lazy" className={`h-full w-full rounded-xl object-cover ${wide ? "object-center" : "object-top"}`} />
                   ) : (
                     <ProjectMockup id={project.id} />
                   )}
@@ -34,7 +36,7 @@ export function ProjectBento() {
                   </span>
                 )}
               </div>
-              <div className="border-t border-line p-5">
+              <div className={`border-t border-line p-5 ${wide ? "lg:flex lg:w-2/5 lg:flex-col lg:justify-center lg:border-l lg:border-t-0" : ""}`}>
                 <div className="flex items-start justify-between gap-3">
                   <div className="min-w-0">
                     <h3 className={`font-semibold leading-snug ${big ? "text-2xl" : "text-lg"}`}>{project.title}</h3>
@@ -55,7 +57,7 @@ export function ProjectBento() {
                     {project.category}
                   </span>
                 </div>
-                {big && <p className="mt-3 line-clamp-2 text-sm leading-relaxed text-muted">{project.description}</p>}
+                {(big || wide) && <p className="mt-3 line-clamp-2 text-sm leading-relaxed text-muted">{project.description}</p>}
                 <ul className="mt-3 flex flex-wrap gap-1.5" aria-label="Technologies">
                   {project.tags.slice(0, big ? 6 : 3).map((tag) => (
                     <li key={tag} className="rounded-md bg-white/5 px-2 py-0.5 text-xs text-muted">
